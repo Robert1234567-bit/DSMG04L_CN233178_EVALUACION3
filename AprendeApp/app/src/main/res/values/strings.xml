@@ -1,0 +1,31 @@
+<resources>
+ <string name="app_name">AprendeApp</string>
+ <string name="welcome_message">¡Bienvenido a AprendeApp!</string>
+ <string name="login">Iniciar sesión</string>
+ <string name="register">Registrarse</string>
+ <string name="logout">Cerrar sesión</string>
+ <string name="email">Correo electrónico</string>
+ <string name="password">Contraseña</string>
+ <string name="confirm_password">Confirmar contraseña</string>
+ <string name="invalid_credentials">Credenciales inválidas</string>
+ <string name="password_requirements">La contraseña debe tener mínimo 8 caracteres, mayúscula, minúscula, número y carácter especial.</string>
+ <string name="add_resource">Agregar recurso</string>
+ <string name="edit_resource">Editar recurso</string>
+ <string name="delete_resource_confirm">¿Eliminar este recurso?</string>
+ <string name="search">Buscar</string>
+ <string name="filter">Filtrar</string>
+ <string name="sort">Ordenar</string>
+ <string name="type">Tipo</string>
+ <string name="title">Título</string>
+ <string name="description">Descripción</string>
+ <string name="link">Enlace</string>
+ <string name="image_url">URL de la imagen</string>
+ <string name="save">Guardar</string>
+ <string name="cancel">Cancelar</string>
+ <string name="ok">OK</string>
+ <string name="resource_added">Recurso agregado</string>
+ <string name="resource_updated">Recurso actualizado</string>
+ <string name="resource_deleted">Recurso eliminado</string>
+ <string name="confirm">Confirmar</string>
+ <string name="loading">Cargando...</string>
+</resources>
